@@ -52,7 +52,7 @@ dependencies {
 
     implementation 'com.itextpdf:itext7-core:9.8.1'
 
-    implementation 'com.nimbusds:nimbus-jose-jwt:10.11'
+    implementation 'com.nimbusds:nimbus-jose-jwt:10.11.1'
 
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
